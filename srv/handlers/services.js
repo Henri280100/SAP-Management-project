@@ -4,6 +4,7 @@ const LOG = cds.log("services.js");
 const MaterialManagementHandler = require("./MaterialManagementHandlers/MaterialManagementHandler");
 
 module.exports = cds.service.impl(async function () {
+  //regin Material Management
   this.on("getMaterialData", async (req) => {
     try {
       return await MaterialManagementHandler.handleGetMaterialList(this, req);
@@ -92,4 +93,6 @@ module.exports = cds.service.impl(async function () {
       LOG.error(error.message);
     }
   });
+
+  // end
 });
