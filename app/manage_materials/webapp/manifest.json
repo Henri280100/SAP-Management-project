@@ -1,0 +1,148 @@
+{
+  "_version": "1.81.0",
+  "sap.app": {
+    "id": "managematerials.managematerials",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.20.2",
+      "toolsId": "18319a2a-c0b5-49ae-a555-d8080133a782"
+    },
+    "dataSources": {
+      "mainService": {
+        "uri": "/odata/v4/practice/",
+        "type": "OData",
+        "settings": {
+          "annotations": [],
+          "odataVersion": "4.0"
+        }
+      },
+      "mainService_v2": {
+        "uri": "/odata/v2/practice/",
+        "type": "OData",
+        "settings": {
+          "annotations": [],
+          "odataVersion": "4.0"
+        }
+      }
+    },
+    "crossNavigation": {
+      "inbounds": {
+        "Materials-manage": {
+          "semanticObject": "Materials",
+          "action": "manage",
+          "title": "Manage Materials",
+          "signature": {
+            "parameters": {},
+            "additionalParameters": "allowed"
+          },
+          "icon": "sap-icon://product"
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "fullWidth": true,
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "handleValidation": true,
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.144.1",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "managematerials.managematerials.i18n.i18n"
+        }
+      },
+      "": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {
+          "operationMode": "Server",
+          "autoExpandSelect": true,
+          "earlyRequests": true
+        }
+      },
+      "odata_v2": {
+        "dataSource": "mainService_v2",
+        "preload": true,
+        "settings": {
+          "operationMode": "Server",
+          "autoExpandSelect": true,
+          "earlyRequests": true
+        }
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "managematerials.managematerials.view",
+        "async": true,
+        "viewPath": "managematerials.managematerials.view"
+      },
+      "routes": [
+        {
+          "name": "Routemanage_materials",
+          "pattern": ":?query:",
+          "target": ["Targetmanage_materials"]
+        }
+      ],
+      "targets": {
+        "Targetmanage_materials": {
+          "id": "manage_materials",
+          "name": "manage_materials"
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "managematerials.managematerials.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  }
+}

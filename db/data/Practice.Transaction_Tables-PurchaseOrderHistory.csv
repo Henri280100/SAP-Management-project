@@ -1,0 +1,1 @@
+PurchaseOrderHistory,PurchaseOrder_PurchaseOrderID,HistoryCategory,PostingDate,Quantity,Amount,Currency_CurrencyCode,MaterialDocument,MaterialDocumentYear

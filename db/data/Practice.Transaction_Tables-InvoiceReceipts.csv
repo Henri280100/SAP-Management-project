@@ -1,0 +1,1 @@
+InvoiceReceiptID,FiscalYear,Supplier_SupplierID,Supplier_SupplierCode,Company_CompanyID,Company_CompanyCode,DocumentDate,PostingDate,GrossAmount,Currency_CurrencyCode,Reference,Status

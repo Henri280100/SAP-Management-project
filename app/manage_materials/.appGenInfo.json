@@ -1,0 +1,23 @@
+{
+  "generationParameters": {
+    "generationDate": "Tue Feb 17 2026 14:15:01 GMT+0700 (Indochina Time)",
+    "generatorPlatform": "Visual Studio Code",
+    "serviceType": "Local CAP",
+    "metadataFilename": "",
+    "serviceUrl": "http://localhost:4004/odata/v4/practice/",
+    "appName": "manage_materials",
+    "appTitle": "Materials Management",
+    "appDescription": "Materials Management",
+    "appNamespace": "manage_materials",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.144.1",
+    "enableEslint": false,
+    "enableTypeScript": true,
+    "showMockDataInfo": false,
+    "generatorVersion": "1.20.2",
+    "template": "Basic V4",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [],
+    "launchText": "To launch the generated app, start your CAP project:  and navigate to the following location in your browser:\n\nhttp://localhost:4004/managematerials.managematerials/index.html"
+  }
+}

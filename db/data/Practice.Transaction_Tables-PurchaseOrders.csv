@@ -1,0 +1,1 @@
+PurchaseOrderID,Plant_PlantCode,Company_CompanyID,Company_CompanyCode,Supplier_SupplierID,Supplier_SupplierCode,PurchasingOrganization,PurchasingGroup,DocumentDate,CreationDate,ExpectedDeliveryDate,OverallStatus,Currency_CurrencyCode

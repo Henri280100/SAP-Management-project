@@ -1,0 +1,1 @@
+ProductID,ProductType,MaterialGroup,ProductName,Description,BaseUnit_code,SalesUnit_code,PurchaseUnit_code,NetWeight,GrossWeight,Volume,StandardPrice,ValuationCurrency,IsBatchManaged,IsSerialNumberManaged,IsSplitValuationActive,IndustrySector,ProductCategory_code,CountryOfOrigin_code,isActive,deletionFlag
