@@ -1,1 +1,1 @@
-ItemID,Material_ProductID,Plant_PlantCode,Quantity,Unit_code,MovementType,Amount,Currency_CurrencyCode,PurchaseOrder_PurchaseOrderID,Header_MaterialDocument,POItemID
+ItemID,MaterialCode,PlantCode,CurrencyCode,PurchaseOrderCode,MaterialDocumentCode,UnitCode,Quantity,MovementType,Amount,POItemID

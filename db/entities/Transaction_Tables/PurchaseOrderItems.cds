@@ -4,8 +4,8 @@ using {Practice.Transaction_Tables.PurchaseOrders} from './PurchaseOrders';
 using {Practice.Master_Tables} from '../schema';
 
 entity PurchaseOrderItems {
-        Header          : Association to PurchaseOrders;
     key ItemID          : String(10)  @title: 'Item ID'  @Common.Label: 'Item ID';
+        Header          : Association to PurchaseOrders;
         Material        : Association to Master_Tables.MaterialModel;
         QuantityOrdered : Decimal(13, 3);
         Unit            : Association to Master_Tables.UnitOfMeasures;

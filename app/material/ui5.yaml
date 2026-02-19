@@ -2,7 +2,7 @@
 
 specVersion: "4.0"
 metadata:
-  name: managematerials.managematerials
+  name: mm.material
 type: application
 server:
   customMiddleware:

@@ -1,1 +1,21 @@
-PlantCode,CompanyCode_CompanyID,CompanyCode_CompanyCode,PlantName,Description,Location,IsActive,createdAt,createdBy,modifiedAt,modifiedBy
+CompanyCode,PlantCode,PlantName,Location,IsActive,createdAt,createdBy,modifiedAt,modifiedBy
+COMP001,PLT001,Global Tech Plant,Tech City,true,2024-01-01T08:00:00Z,admin,2024-06-01T12:00:00Z,admin
+COMP002,PLT002,Innovatech Plant,Innovate City,true,2024-01-02T08:00:00Z,admin,2024-06-02T12:00:00Z,admin
+COMP003,PLT003,Green Energy Plant,Green City,true,2024-01-03T08:00:00Z,admin,2024-06-03T12:00:00Z,admin
+COMP004,PLT004,HealthPlus Plant,Health City,true,2024-01-04T08:00:00Z,admin,2024-06-04T12:00:00Z,admin
+COMP005,PLT005,FinTech Plant,Finance City,true,2024-01-05T08:00:00Z,admin,2024-06-05T12:00:00Z,admin
+COMP006,PLT006,AutoDrive Plant,Auto City,true,2024-01-06T08:00:00Z,admin,2024-06-06T12:00:00Z,admin
+COMP007,PLT007,Foodies Plant,Food City,true,2024-01-07T08:00:00Z,admin,2024-06-07T12:00:00Z,admin
+COMP008,PLT008,TravelEase Plant,Travel City,true,2024-01-08T08:00:00Z,admin,2024-06-08T12:00:00Z,admin
+COMP009,PLT009,SmartHome Plant,Smart City,true,2024-01-09T08:00:00Z,admin,2024-06-09T12:00:00Z,admin
+COMP010,PLT010,Education First Plant,Education City,true,2024-01-10T08:00:00Z,admin,2024-06-10T12:00:00Z,admin
+COMP011,PLT011,Tech Innovators Plant,Tech City,true,2024-01-11T08:00:00Z,admin,2024-06-11T12:00:00Z,admin
+COMP012,PLT012,GreenTech Plant,Green City,true,2024-01-12T08:00:00Z,admin,2024-06-12T12:00:00Z,admin
+COMP013,PLT013,HealthCare Plus Plant,Health City,true,2024-01-13T08:00:00Z,admin,2024-06-13T12:00:00Z,admin
+COMP014,PLT014,FinTech Solutions Plant,Finance City,true,2024-01-14T08:00:00Z,admin,2024-06-14T12:00:00Z,admin
+COMP015,PLT015,AutoDrive Innovations Plant,Auto City,true,2024-01-15T08:00:00Z,admin,2024-06-15T12:00:00Z,admin
+COMP016,PLT016,Foodies Paradise Plant,Food City,true,2024-01-16T08:00:00Z,admin,2024-06-16T12:00:00Z,admin
+COMP017,PLT017,TravelEase Solutions Plant,Travel City,true,2024-01-17T08:00:00Z,admin,2024-06-17T12:00:00Z,admin
+COMP018,PLT018,SmartHome Innovations Plant,Smart City,true,2024-01-18T08:00:00Z,admin,2024-06-18T12:00:00Z,admin
+COMP019,PLT019,Education First Solutions Plant,Education City,true,2024-01-19T08:00:00Z,admin,2024-06-19T12:00:00Z,admin
+COMP020,PLT020,Tech Innovators Inc. Plant,Tech City,true,2024-01-20T08:00:00Z,admin,2024-06-20T12:00:00Z,admin

@@ -1,7 +1,7 @@
 {
   "_version": "1.81.0",
   "sap.app": {
-    "id": "managematerials.managematerials",
+    "id": "mm.material",
     "type": "application",
     "i18n": "i18n/i18n.properties",
     "applicationVersion": {
@@ -13,7 +13,7 @@
     "sourceTemplate": {
       "id": "@sap/generator-fiori:basic",
       "version": "1.20.2",
-      "toolsId": "18319a2a-c0b5-49ae-a555-d8080133a782"
+      "toolsId": "688fe681-bcda-4ffe-bd4a-408ec4834210"
     },
     "dataSources": {
       "mainService": {
@@ -23,33 +23,10 @@
           "annotations": [],
           "odataVersion": "4.0"
         }
-      },
-      "mainService_v2": {
-        "uri": "/odata/v2/practice/",
-        "type": "OData",
-        "settings": {
-          "annotations": [],
-          "odataVersion": "4.0"
-        }
-      }
-    },
-    "crossNavigation": {
-      "inbounds": {
-        "Materials-manage": {
-          "semanticObject": "Materials",
-          "action": "manage",
-          "title": "Manage Materials",
-          "signature": {
-            "parameters": {},
-            "additionalParameters": "allowed"
-          },
-          "icon": "sap-icon://product"
-        }
       }
     }
   },
   "sap.ui": {
-    "fullWidth": true,
     "technology": "UI5",
     "icons": {
       "icon": "",
@@ -66,7 +43,6 @@
     }
   },
   "sap.ui5": {
-    "handleValidation": true,
     "flexEnabled": true,
     "dependencies": {
       "minUI5Version": "1.144.1",
@@ -83,20 +59,11 @@
       "i18n": {
         "type": "sap.ui.model.resource.ResourceModel",
         "settings": {
-          "bundleName": "managematerials.managematerials.i18n.i18n"
+          "bundleName": "mm.material.i18n.i18n"
         }
       },
       "": {
         "dataSource": "mainService",
-        "preload": true,
-        "settings": {
-          "operationMode": "Server",
-          "autoExpandSelect": true,
-          "earlyRequests": true
-        }
-      },
-      "odata_v2": {
-        "dataSource": "mainService_v2",
         "preload": true,
         "settings": {
           "operationMode": "Server",
@@ -120,26 +87,28 @@
         "transition": "slide",
         "type": "View",
         "viewType": "XML",
-        "path": "managematerials.managematerials.view",
+        "path": "mm.material.view",
         "async": true,
-        "viewPath": "managematerials.managematerials.view"
+        "viewPath": "mm.material.view"
       },
       "routes": [
         {
-          "name": "Routemanage_materials",
+          "name": "Routematerial_management",
           "pattern": ":?query:",
-          "target": ["Targetmanage_materials"]
+          "target": [
+            "Targetmaterial_management"
+          ]
         }
       ],
       "targets": {
-        "Targetmanage_materials": {
-          "id": "manage_materials",
-          "name": "manage_materials"
+        "Targetmaterial_management": {
+          "id": "material_management",
+          "name": "material_management"
         }
       }
     },
     "rootView": {
-      "viewName": "managematerials.managematerials.view.App",
+      "viewName": "mm.material.view.App",
       "type": "XML",
       "id": "App",
       "async": true

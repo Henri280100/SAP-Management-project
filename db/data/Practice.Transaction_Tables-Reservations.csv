@@ -1,1 +1,1 @@
-ReservationID,Material_ProductID,Plant_PlantCode,StorageLocation,Quantity,MovementType,Unit_code,RequirementDate,ReservedFor,Status
+ReservationID,FiscalYear,MaterialCode,PlantCode,StorageLocation,Quantity,MovementType,Unit_UnitCode,RequirementDate,ReservedFor,Status

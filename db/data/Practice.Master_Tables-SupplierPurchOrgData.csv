@@ -1,1 +1,1 @@
-purchasingOrganization,supplier_SupplierID,supplier_SupplierCode,purchasingGroup,incoterms,paymentTerms
+SupplierPurchOrgCode,SupplierCode,PurchasingGroupCode,incoterms,paymentTerms

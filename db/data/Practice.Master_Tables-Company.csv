@@ -1,1 +1,21 @@
 CompanyID,CompanyCode,CompanyName,Address,City,PostalCode,Country,Phone
+C001,COMP001,Global Tech Solutions,123 Tech Avenue,Tech City,12345,USA,+1-555-1234
+C002,COMP002,Innovatech Industries,456 Innovation Road,Innovate City,67890,USA,+1-555-5678
+C003,COMP003,Green Energy Corp,789 Green Street,Green City,54321,USA,+1-555-9012
+C004,COMP004,HealthPlus Pharmaceuticals,321 Health Blvd,Health City,98765,USA,+1-555-3456
+C005,COMP005,FinTech Innovations,654 Finance Lane,Finance City,13579,USA,+1-555-7890
+C006,COMP006,AutoDrive Motors,987 Auto Drive,Auto City,24680,USA,+1-555-2345
+C007,COMP007,Foodies Delight,159 Culinary Street,Food City,11223,USA,+1-555-6789
+C008,COMP008,TravelEase Agency,753 Travel Road,Travel City,33445,USA,+1-555-0123
+C009,COMP009,SmartHome Solutions,852 Smart Street,Smart City,55667,USA,+1-555-4567
+C010,COMP010,Education First,951 Learning Lane,Education City,77889,USA,+1-555-8901
+C011,COMP011,Tech Innovators,357 Innovation Blvd,Tech City,12345,USA,+1-555-2345
+C012,COMP012,GreenTech Solutions,258 Green Street,Green City,54321,USA,+1-555-6789
+C013,COMP013,HealthCare Plus,654 Health Ave,Health City,98765,USA,+1-555-0123
+C014,COMP014,FinTech Solutions,321 Finance Road,Finance City,13579,USA,+1-555-3456
+C015,COMP015,AutoDrive Innovations,789 Auto Drive,Auto City,24680,USA,+1-555-7890
+C016,COMP016,Foodies Paradise,159 Culinary Street,Food City,11223,USA,+1-555-2345
+C017,COMP017,TravelEase Solutions,753 Travel Road,Travel City,33445,USA,+1-555-6789
+C018,COMP018,SmartHome Innovations,852 Smart Street,Smart City,55667,USA,+1-555-0123
+C019,COMP019,Education First Solutions,951 Learning Lane,Education City,77889,USA,+1-555-3456
+C020,COMP020,Tech Innovators Inc.,357 Innovation Blvd,Tech City,12345,USA,+1-555-6789

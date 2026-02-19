@@ -1,1 +1,11 @@
-code
+ProductCategoryCode,CategoryName,CategoryDescription
+PC001,Electronics,Devices and gadgets related to electronics
+PC002,Mechanical,Components and machinery related to mechanical engineering
+PC003,Textiles,Fabrics and materials related to textile industry
+PC004,Food and Beverages,Products related to food and beverage industry
+PC005,Automotive,Parts and accessories related to automotive industry
+PC006,Pharmaceuticals,Medicines and healthcare products
+PC007,Construction,Materials and equipment related to construction industry
+PC008,Consumer Goods,Products for everyday consumer use
+PC009,Industrial Equipment,Heavy machinery and equipment for industrial use
+PC010,Renewable Energy,Products related to renewable energy sources

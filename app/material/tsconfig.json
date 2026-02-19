@@ -11,7 +11,7 @@
     "outDir": "./dist",
     "baseUrl": "./",
     "paths": {
-      "managematerials/managematerials/*": [
+      "mm/material/*": [
         "./webapp/*"
       ]
     },

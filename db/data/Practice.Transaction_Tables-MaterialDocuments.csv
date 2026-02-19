@@ -1,1 +1,1 @@
-MaterialDocument,FiscalYear,PostingDate,DocumentDate,MovementType,CreatedBy,ReferenceDocument,ReferenceCategory
+MaterialDocument,FiscalYear,MaterialDocumentItems,PostingDate,DocumentDate,MovementType,CreatedBy,ReferenceDocument,ReferenceCategory

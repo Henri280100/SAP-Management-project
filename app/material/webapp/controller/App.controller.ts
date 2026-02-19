@@ -1,9 +1,9 @@
 import Controller from "sap/ui/core/mvc/Controller";
 
 /**
- * @namespace managematerials.managematerials.controller
+ * @namespace mm.material.controller
  */
-export default class manage_materials extends Controller {
+export default class App extends Controller {
 
     /*eslint-disable @typescript-eslint/no-empty-function*/
     public onInit(): void {

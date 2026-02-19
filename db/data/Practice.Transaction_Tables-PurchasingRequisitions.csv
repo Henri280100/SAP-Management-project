@@ -1,1 +1,1 @@
-RequisitionID,Plant_PlantCode,Company_CompanyID,Company_CompanyCode,RequestedBy,CreationDate,DeliveryDate,PurchasingGroup,OverallStatus
+RequisitionCode,PlantCode,CompanyCode,PurchasingGroup,RequestedBy,CreationDate,DeliveryDate,OverallStatus

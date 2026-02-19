@@ -1,4 +1,4 @@
-<mvc:View controllerName="managematerials.managematerials.controller.App"
+<mvc:View controllerName="mm.material.controller.App"
     displayBlock="true"
     xmlns:mvc="sap.ui.core.mvc"
     xmlns="sap.m">
