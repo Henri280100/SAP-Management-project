@@ -17,6 +17,14 @@
     },
     "dataSources": {
       "mainService": {
+        "uri": "/odata/v2/practice/",
+        "type": "OData",
+        "settings": {
+          "annotations": [],
+          "odataVersion": "2.0"
+        }
+      },
+      "mainService_v4": {
         "uri": "/odata/v4/practice/",
         "type": "OData",
         "settings": {
@@ -24,9 +32,24 @@
           "odataVersion": "4.0"
         }
       }
+    },
+     "crossNavigation": {
+      "inbounds": {
+        "Materials-manage": {
+          "semanticObject": "Materials",
+          "action": "manage",
+          "title": "Manage Materials",
+          "signature": {
+            "parameters": {},
+            "additionalParameters": "allowed"
+          },
+          "icon": "sap-icon://product"
+        }
+      }
     }
   },
   "sap.ui": {
+    "fullWidth": true,
     "technology": "UI5",
     "icons": {
       "icon": "",
@@ -43,6 +66,7 @@
     }
   },
   "sap.ui5": {
+    "handleValidation": true,
     "flexEnabled": true,
     "dependencies": {
       "minUI5Version": "1.144.1",
@@ -64,6 +88,15 @@
       },
       "": {
         "dataSource": "mainService",
+        "preload": true,
+        "settings": {
+          "operationMode": "Server",
+          "autoExpandSelect": true,
+          "earlyRequests": true
+        }
+      },
+      "odata-v4": {
+        "dataSource": "mainService_v4",
         "preload": true,
         "settings": {
           "operationMode": "Server",
@@ -95,9 +128,7 @@
         {
           "name": "Routematerial_management",
           "pattern": ":?query:",
-          "target": [
-            "Targetmaterial_management"
-          ]
+          "target": ["Targetmaterial_management"]
         }
       ],
       "targets": {

@@ -26,6 +26,19 @@ const onQueryGetCompanyByCode = async (srv, req) => {
   }
 };
 
+const onQueryCurrencyByCompany = async (srv, req) => {
+  const { Currency } = srv.entities;
+  const { companyCode } = req.data;
+  try {
+    const currency = await SELECT.from(Currency).where({
+      CompanyCode: companyCode,
+    });
+    return currency.length > 0 ? currency[0] : null;
+  } catch (error) {
+    throw error;
+  }
+};
+
 //#endregion
 
 //#region get Plant
@@ -301,4 +314,5 @@ module.exports = {
   onQueryGetCompany,
   onQueryGetCompanyByCode,
   onQueryGetPlant,
+  onQueryCurrencyByCompany,
 };

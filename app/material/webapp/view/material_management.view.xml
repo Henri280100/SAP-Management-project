@@ -1,6 +1,198 @@
-<mvc:View controllerName="mm.material.controller.material_management"
+<mvc:View
+    xmlns:f="sap.f"
+    controllerName="mm.material.controller.material_management"
     xmlns:mvc="sap.ui.core.mvc"
-    xmlns="sap.m">
-    <Page id="page" title="{i18n>title}">
-    </Page>
+    xmlns="sap.ui.table"
+    xmlns:sfb="sap.ui.comp.smartfilterbar"
+    xmlns:m="sap.m"
+    displayBlock="true"
+>
+    <f:DynamicPage
+        id="idDynamicPage"
+        toggleHeaderOnTitleClick="true"
+        preserveHeaderStateOnScroll="true"
+    >
+        <f:title>
+            <f:DynamicPageTitle id="idGenDynamicPageTitle">
+                <f:heading>
+                    <m:Title
+                        id="idMaterialManagementTitle"
+                        text="{i18n>title}"
+                    />
+                </f:heading>
+            </f:DynamicPageTitle>
+        </f:title>
+        <f:header>
+            <f:DynamicPageHeader id="idGenDynamicPageHeader">
+                <sfb:SmartFilterBar
+                    id="idSmartFilterBar"
+                    entitySet="MaterialModel"
+                    showGoOnFB="false"
+                    useToolbar="true"
+                    initialise="onSmartFilterBarInitialise"
+                    filterChange="onFilterBarChanged"
+                    showFilterConfiguration="false"
+                >
+                    <sfb:controlConfiguration>
+                        <sfb:ControlConfiguration
+                            key="CompanyCode"
+                            visibleInAdvancedArea="true"
+                            id="idCompanyControlConfiguration"
+                            mandatory="mandatory"
+                            filterType="single"
+                        />
+                        <sfb:ControlConfiguration
+                            key="PlantCode"
+                            visibleInAdvancedArea="true"
+                            mandatory="mandatory"
+                            id="idPlantControlConfiguration"
+                            filterType="single"
+                        />
+                        <sfb:ControlConfiguration
+                            key="CurrencyCode"
+                            visibleInAdvancedArea="true"
+                            id="idCurrencyControlConfiguration"
+                            filterType="single"
+                        />
+                        <sfb:ControlConfiguration
+                            key="FiscalYear"
+                            mandatory="mandatory"
+                            visibleInAdvancedArea="true"
+                            id="idFiscalYearControlConfiguration"
+                            filterType="single"
+                        >
+                            <sfb:customControl>
+                                <m:DatePicker
+                                    id="idFiscalYearDatePicker"
+                                    value="{
+                                        path: 'FiscalYear',
+                                        type: 'sap.ui.model.type.Date',
+                                        formatOptions: {
+                                            pattern: 'yyyy/MM'
+                                        }
+                                    }"
+                                    change="onFiscalYearChange"
+                                />
+                            </sfb:customControl>
+                        </sfb:ControlConfiguration>
+                        <sfb:ControlConfiguration
+                            id="idSearchControlConfiguration"
+                            key="SearchButton"
+                        >
+                            <sfb:customControl>
+                                <m:HBox id="idSearchHBox">
+                                    <m:Button
+                                        id="idSearchButton"
+                                        text="{i18n>search}"
+                                        type="Emphasized"
+                                        press="onSearchButtonPress"
+                                    />
+                                </m:HBox>
+                            </sfb:customControl>
+                        </sfb:ControlConfiguration>
+                        <sfb:ControlConfiguration
+                            id="idGenControlConfiguration"
+                            key="UploadDownload"
+                        >
+                            <sfb:customControl>
+                                <m:HBox id="idHBox">
+                                    <m:Button
+                                        id="idUploadButton"
+                                        text="{i18n>upload}"
+                                        type="Transparent"
+                                        press="onUploadButtonPress"
+                                        enabled="{= ${mainViewModel>/bIsActiveBtn}}"
+                                    />
+                                    <m:Button
+                                        id="idDownloadButton"
+                                        text="{i18n>download}"
+                                        type="Transparent"
+                                        press="onDownloadButtonPress"
+                                        enabled="{= ${mainViewModel>/bIsActiveBtn}}"
+                                    />
+                                </m:HBox>
+                            </sfb:customControl>
+                        </sfb:ControlConfiguration>
+                    </sfb:controlConfiguration>
+                    <sfb:layoutData>
+                        <m:FlexItemData shrinkFactor="0" />
+                    </sfb:layoutData>
+                </sfb:SmartFilterBar>
+            </f:DynamicPageHeader>
+        </f:header>
+        <f:content>
+            <Table
+                id="idMaterialTable"
+                rows="{mainViewModel>/MaterialModel}"
+                selectionMode="None"
+                alternateRowColors="true"
+                rowMode="Auto"
+                visible="{mainViewModel>/bVisibleTable}"
+                fixedColumnCount="1"
+                rowsUpdated="onTableRowsUpdated"
+                rowSelectionChange="onTableRowSelectionChange"
+            >
+                <extension>
+                    <m:OverflowToolbar
+                        id="idOverflowToolbar"
+                        style="Clear"
+                    >
+                        <m:ToolbarSpacer />
+                        <m:Button
+                            id="idSaveButton"
+                            text="{i18n>save}"
+                            press="onSaveButtonPress"
+                            enabled="{mainViewModel>/bEnableSaveButton}"
+                            visible="{mainViewModel>/isEditMode}"
+                            type="Emphasized"
+                        />
+                        <m:Button
+                            id="idCancelButton"
+                            text="{i18n>cancel}"
+                            visible="{mainViewModel>/isEditMode}"
+                            enabled="{mainViewModel>/isEditMode}"
+                            press="onCancelButtonPress"
+                            type="Reject"
+                        />
+                        <m:Button
+                            id="idEditButton"
+                            text="{i18n>edit}"
+                            press="onEditButtonPress"
+                            enabled="{= ${mainViewModel>/bIsActiveBtn}}"
+                            visible="{= !${mainViewModel>/isEditMode}}"
+                            type="Emphasized"
+                        />
+                        <m:Button
+                            id="idAddButton"
+                            text="{i18n>add}"
+                            press="onAddButtonPress"
+                            visible="{mainViewModel>/isEditMode}"
+                            type="Emphasized"
+                        />
+                        <m:Button
+                            id="idDeleteButton"
+                            text="{i18n>delete}"
+                            press="onDeleteButtonPress"
+                            visible="{mainViewModel>/isEditMode}"
+                            type="Reject"
+                        />
+                        <m:Button
+                            id="idActivateButton"
+                            text="{i18n>activate}"
+                            press="onActivateButtonPress"
+                            visible="{mainViewModel>/bIsActiveBtn}"
+                            type="Accept"
+                        />
+                        <m:Button
+                            id="idDeactivateButton"
+                            text="{i18n>deactivate}"
+                            press="onDeactivateButtonPress"
+                            visible="{mainViewModel>/bIsDeactivateBtn}"
+                            type="Negative"
+                        />
+                    </m:OverflowToolbar>
+                </extension>
+            </Table>
+        </f:content>
+    </f:DynamicPage>
 </mvc:View>

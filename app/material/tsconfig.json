@@ -1,26 +1,22 @@
 {
   "compilerOptions": {
     "target": "es2022",
-    "module": "es2022",
+    "module": "nodenext",
     "skipLibCheck": true,
     "allowJs": true,
     "strict": true,
     "strictPropertyInitialization": false,
-    "moduleResolution": "node",
+    "moduleResolution": "node16",
     "rootDir": "./webapp",
     "outDir": "./dist",
+    "types": ["@openui5/types", "@sapui5/types"],
     "baseUrl": "./",
     "paths": {
       "mm/material/*": [
         "./webapp/*"
       ]
     },
-    "typeRoots": [
-      "./node_modules/@types",
-      "./node_modules/@sapui5/types",
-      "../../node_modules/@types",
-      "../../node_modules/@sapui5/types"
-    ]
+
   },
   "include": [
     "./webapp/**/*"

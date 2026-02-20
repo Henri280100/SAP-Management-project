@@ -37,8 +37,8 @@ service PracticeService {
     // ────────────────────────────────────────────────
     action activateMaterialModel(materialID: String)                          returns Boolean;
     action deactivateMaterialModel(materialID: String)                        returns Boolean;
-    action deleteMaterialData(materialID: String)                            returns Boolean;
-    action addMaterialData()                                                 returns MaterialModel;
+    action deleteMaterialData(materialID: String)                             returns Boolean;
+    action addMaterialData()                                                  returns MaterialModel;
 
     action uploadMaterialExcel(companyCode: String,
                                plant: String,
@@ -163,4 +163,7 @@ service PracticeService {
     action commitBudgetForDocument(docType: String, docNumber: String)        returns Boolean; // Commit funds (e.g., for PR/PO)
     action releaseBudgetCommitment(docType: String, docNumber: String)        returns Boolean; // Reduce commitment after GR/Invoice
     action postFinancialDocument(docType: String, docNumber: String)          returns Boolean; // Generic FI posting (e.g., for MM-FI sync)
+
+    // Additional actions for other entities (e.g., Company, Plants, etc.) can be defined similarly following the patterns above.
+    action getDisplayCurrencyByCompany(oFilter: String)                       returns Currency;
 }

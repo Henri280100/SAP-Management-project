@@ -4,6 +4,7 @@ using {Practice.Master_Tables.UnitOfMeasures} from './UnitOfMeasures';
 using {Practice.Master_Tables.ProductCategories} from './ProductCategories';
 using {Practice.Master_Tables.Company} from './Company';
 using {Practice.Master_Tables.Plants} from './Plants';
+using {Practice.Master_Tables.Currency} from './Currency';
 using {Country} from '@sap/cds/common';
 
 type MaterialCode      : String(5);
@@ -18,6 +19,8 @@ entity MaterialModel {
     key CompanyCode            : String(4)             @title: 'Company Code'   @Common.Label: 'Company Code';
     key PlantCode              : String(4)             @title: 'Plant Code'     @Common.Label: 'Plant Code';
     key FiscalYear             : String(4)             @title: 'Fiscal Year'    @Common.Label: 'Fiscal Year';
+    key CurrencyCode           : String(3)             @title: 'Currency Code'  @Common.Label: 'Currency';
+
         ProductType            : ProductTypeCode       @title                           : 'Material Type';
         MaterialGroup          : MaterialGroupCode     @title                           : 'Material Group';
         MaterialName           : String(60)            @title                           : 'Material Name';
@@ -40,10 +43,10 @@ entity MaterialModel {
         CountryOfOrigin        : Country;
         isActive               : Boolean default true;
         deletionFlag           : Boolean default false;
-
-        to_PlantCode           : Association to Plants
-                                     on to_PlantCode.PlantCode = $self.PlantCode;
         to_CompanyCode         : Association to Company
                                      on to_CompanyCode.CompanyCode = $self.CompanyCode;
-
+        to_PlantCode           : Association to Plants
+                                     on to_PlantCode.PlantCode = $self.PlantCode;
+        to_CurrencyCode        : Association to Currency
+                                     on to_CurrencyCode.CurrencyCode = $self.CurrencyCode;
 }

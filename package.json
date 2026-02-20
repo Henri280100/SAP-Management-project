@@ -6,6 +6,7 @@
   "license": "UNLICENSED",
   "private": true,
   "dependencies": {
+    "@cap-js-community/odata-v2-adapter": "^1.15.9",
     "@sap/cds": "^9",
     "cds-launchpad-plugin": "^2.2.0",
     "cds-plugin-ui5": "^0.16.3",
@@ -37,6 +38,6 @@
     }
   },
   "sapux": [
-    "app/manage_materials"
+    "app/material"
   ]
 }
